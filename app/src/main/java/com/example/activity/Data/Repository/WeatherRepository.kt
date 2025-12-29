@@ -8,7 +8,7 @@ class WeatherRepository (private val apiService: WeatherApiService){
     suspend fun GetWeatherData(location: String) : Result<WeatherResponse> {
         return try {
             val response: Response<WeatherResponse> = apiService.GetCurrencyWeather(
-                key = "8dffc6a6def548ecb8423110251012",
+                key = "679ca92f0d784915a4584133251212",
                 q = location
             )
             if (response.isSuccessful) {
